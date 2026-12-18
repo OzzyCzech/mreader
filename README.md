@@ -38,15 +38,15 @@ curl -s https://example.com/article | mreader - --url https://example.com/articl
 
 ### Options
 
-| Flag | Description |
-|------|-------------|
-| `-o, --output <file>` | Write output to file instead of stdout |
-| `-j, --json` | Output as JSON |
-| `--no-frontmatter` | Omit YAML frontmatter from output |
+| Flag                       | Description                                            |
+| -------------------------- | ------------------------------------------------------ |
+| `-o, --output <file>`      | Write output to file instead of stdout                 |
+| `-j, --json`               | Output as JSON                                         |
+| `--no-frontmatter`         | Omit YAML frontmatter from output                      |
 | `--no-content-negotiation` | Skip `Accept: text/markdown`, always extract from HTML |
-| `--url <url>` | Base URL for stdin mode |
-| `-h, --help` | Show help |
-| `-v, --version` | Show version |
+| `--url <url>`              | Base URL for stdin mode                                |
+| `-h, --help`               | Show help                                              |
+| `-v, --version`            | Show version                                           |
 
 ## Content negotiation
 
@@ -82,9 +82,9 @@ Options:
 
 ```ts
 interface ReadOptions {
-  headers?: Record<string, string>;
-  signal?: AbortSignal;
-  noContentNegotiation?: boolean; // skip Accept: text/markdown
+	headers?: Record<string, string>;
+	signal?: AbortSignal;
+	noContentNegotiation?: boolean; // skip Accept: text/markdown
 }
 ```
 
@@ -100,13 +100,13 @@ Returns the article as a Markdown string, optionally prefixed with YAML frontmat
 
 ```ts
 interface Article {
-  title: string;
-  author: string | null;
-  content: string; // Markdown
-  excerpt: string | null;
-  published: string | null;
-  source: string | null;
-  url: string;
+	title: string;
+	author: string | null;
+	content: string; // Markdown
+	excerpt: string | null;
+	published: string | null;
+	source: string | null;
+	url: string;
 }
 ```
 
