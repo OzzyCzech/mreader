@@ -6,6 +6,10 @@ updates:
       interval: monthly
     cooldown:
       default-days: 7
+    ignore:
+      # article-extractor 9 leaves HTML entities (&#160;) in descriptions
+      - dependency-name: "@extractus/article-extractor"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types: [minor, patch]
