@@ -63,7 +63,7 @@
 		"@types/turndown": "^5.0.6",
 		"np": "^12.1.1",
 		"tsdown": "^0.23.10",
-		"typescript": "^6.0.3"
+		"typescript": "^7.0.2"
 	},
 	"resolutions": {
 		"tmp": "^0.2.7"
