@@ -52,7 +52,7 @@
 		"node": ">=22"
 	},
 	"dependencies": {
-		"@extractus/article-extractor": "^8.1.0",
+		"@extractus/article-extractor": "^9.0.1",
 		"turndown": "^7.2.5"
 	},
 	"devDependencies": {
